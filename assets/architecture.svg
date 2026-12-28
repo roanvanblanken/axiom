@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1164" height="222" viewBox="0 0 1164 222" role="img" aria-label="axiom architecture">
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#62758a"/></marker></defs>
+<rect width="1164" height="222" rx="14" fill="#f3f6f9"/>
+<path d="M212 53 C232 53 227 111 245 111" fill="none" stroke="#62758a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M212 169 C232 169 227 111 245 111" fill="none" stroke="#62758a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M447 111 C467 111 462 53 480 53" fill="none" stroke="#62758a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M582 90v40" fill="none" stroke="#62758a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M682 53 C702 53 697 111 715 111" fill="none" stroke="#62758a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M682 169 C702 169 697 111 715 111" fill="none" stroke="#62758a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M917 111 C937 111 932 111 950 111" fill="none" stroke="#62758a" stroke-width="2" marker-end="url(#arrow)"/>
+<g font-family="Arial,sans-serif" fill="#4938a3" font-size="16"><text x="592" y="116">No</text><text x="692" y="44">Yes</text></g>
+<g transform="translate(12 16)" font-family="Arial,sans-serif" text-anchor="middle">
+<rect width="200" height="74" rx="8" fill="#fff" stroke="#c6d1de"/>
+<text x="100" y="31" font-size="19" font-weight="bold" fill="#5746ad">Input fields</text>
+<text x="100" y="55" font-size="16" fill="#405368">sequences</text></g>
+<g transform="translate(12 132)" font-family="Arial,sans-serif" text-anchor="middle">
+<rect width="200" height="74" rx="8" fill="#fff" stroke="#c6d1de"/>
+<text x="100" y="31" font-size="19" font-weight="bold" fill="#5746ad">Observations</text>
+<text x="100" y="55" font-size="16" fill="#405368">8 labeled counts</text></g>
+<g transform="translate(247 74)" font-family="Arial,sans-serif" text-anchor="middle">
+<rect width="200" height="74" rx="8" fill="#fff" stroke="#c6d1de"/>
+<text x="100" y="31" font-size="19" font-weight="bold" fill="#5746ad">Shared rules</text>
+<text x="100" y="55" font-size="16" fill="#405368">find exact matches</text></g>
+<g transform="translate(482 16)" font-family="Arial,sans-serif" text-anchor="middle">
+<rect width="200" height="74" rx="8" fill="#fff" stroke="#c6d1de"/>
+<text x="100" y="31" font-size="19" font-weight="bold" fill="#5746ad">Evidence bound</text>
+<text x="100" y="55" font-size="16" fill="#405368">omitted mass ≤ 2%</text></g>
+<g transform="translate(482 132)" font-family="Arial,sans-serif" text-anchor="middle">
+<rect width="200" height="74" rx="8" fill="#fff" stroke="#c6d1de"/>
+<text x="100" y="31" font-size="19" font-weight="bold" fill="#5746ad">Exact search</text>
+<text x="100" y="55" font-size="16" fill="#405368">independent rules</text></g>
+<g transform="translate(717 74)" font-family="Arial,sans-serif" text-anchor="middle">
+<rect width="200" height="74" rx="8" fill="#fff" stroke="#c6d1de"/>
+<text x="100" y="31" font-size="19" font-weight="bold" fill="#5746ad">Prediction</text>
+<text x="100" y="55" font-size="16" fill="#405368">posterior mean</text></g>
+<g transform="translate(952 74)" font-family="Arial,sans-serif" text-anchor="middle">
+<rect width="200" height="74" rx="8" fill="#5746ad" stroke="#5746ad"/>
+<text x="100" y="31" font-size="19" font-weight="bold" fill="#fff">Evaluation</text>
+<text x="100" y="55" font-size="16" fill="#fff">24 unseen counts</text></g>
+</svg>
